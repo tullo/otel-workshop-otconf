@@ -25,10 +25,10 @@ go.opentelemetry.io/contrib/instrumentation/net/http/httptrace/otelhttptrace v0.
 go.opentelemetry.io/contrib/instrumentation/net/http/httptrace/otelhttptrace v0.46.1/go.mod h1:GnOaBaFQ2we3b9AGWJpsBa7v1S5RlQzlC3O7dRMxZhM=
 go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.46.1 h1:aFJWCqJMNjENlcleuuOkGAPH82y0yULBScfXcIEdS24=
 go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.46.1/go.mod h1:sEGXWArGqc3tVa+ekntsN65DmVbVeW+7lTKTjZF3/Fo=
-go.opentelemetry.io/contrib/propagators/b3 v1.47.0 h1:vlKDmtjhe1R0d7kdov/+KVTKWOKeGLyohB+iXoDPRMQ=
-go.opentelemetry.io/contrib/propagators/b3 v1.47.0/go.mod h1:0zRiXIfXU30PKYMsdbqYbGK8iHF8KqyPi0qdXT2wAuE=
-go.opentelemetry.io/contrib/propagators/ot v1.47.0 h1:nZUqh0/8CMRh7fQMfJl3HWFW92vqJ4FcTRQ7lrubOO4=
-go.opentelemetry.io/contrib/propagators/ot v1.47.0/go.mod h1:K3kUrioG2mDmYF2xaEbjASrL0Slv6b7deOeV/4QofgU=
+go.opentelemetry.io/contrib/propagators/b3 v1.48.0 h1:5d2dULfg+HkS/wFVq9lAfd38GJqSWN9c5Oa98K4aifA=
+go.opentelemetry.io/contrib/propagators/b3 v1.48.0/go.mod h1:iRMemdp2Q/JlDVJk/bz3+dggc+SZ2ITzrRgfq9a6bSU=
+go.opentelemetry.io/contrib/propagators/ot v1.48.0 h1:Cy78O/FiPd9SC88+CfA2zDLsfcXUPtzNSpDQsKp5KmQ=
+go.opentelemetry.io/contrib/propagators/ot v1.48.0/go.mod h1:jdOBoh9ZRA+7lyczT1M733qGZrGXkx5asp+b2LPO04A=
 go.opentelemetry.io/otel v1.48.0 h1:+B+p9J2Mt8jNFzbQddQzBt5dcwIzjYZVeRE1pPaTI6Y=
 go.opentelemetry.io/otel v1.48.0/go.mod h1:eZOWPvdtyhR+5xJ4z53+JXD94Kb6ulSVbRYF5s3Ez9s=
 go.opentelemetry.io/otel/log v1.48.0 h1:End7kfHjTOT7m2aQxasIeXyk03VkGja8OLy/z11DzOw=
